@@ -1,0 +1,2 @@
+{"officeCode": "1", "city": "Boston", "phone": "555-0201", "addressLine1": "10 Example Ave", "addressLine2": null, "state": "MA", "country": "USA", "postalCode": "02101", "territory": "NA"}
+{"officeCode": "2", "city": "Paris", "phone": "555-0202", "addressLine1": "20 Example Ave", "addressLine2": "Floor 1", "state": null, "country": "France", "postalCode": "75001", "territory": "EMEA"}

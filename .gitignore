@@ -1,0 +1,21 @@
+.project/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfplan
+terraform/project.auto.tfvars.json
+terraform/crash.log
+*.pyc
+
+# Local notebook results and environment files
+*.executed.ipynb
+.env
+.env.*
+!.env.example
+.venv/
+*.pem
+*.key
+terraform/*.tfvars
+terraform/*.tfvars.json

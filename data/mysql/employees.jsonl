@@ -1,0 +1,2 @@
+{"employeeNumber": 1001, "lastName": "Stone", "firstName": "Morgan", "extension": "x001", "email": "morgan@example.invalid", "officeCode": "1", "reportsTo": null, "jobTitle": "Sales Manager"}
+{"employeeNumber": 1002, "lastName": "Reed", "firstName": "Taylor", "extension": "x002", "email": "taylor@example.invalid", "officeCode": "2", "reportsTo": 1001, "jobTitle": "Sales Rep"}
